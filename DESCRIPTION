@@ -1,8 +1,7 @@
 Package: stablespec
 Type: Package
 Title: Stable Specification Search in Structural Equation Models
-Version: 0.3.0
-Date: 2017-04-04
+Version: 0.3.0.9001
 Authors@R: c(
     person("Ridho", "Rahmadi", , "r.rahmadi@cs.ru.nl", c("aut", "cre")),
     person("Perry", "Groot", role = c("aut", "ths")),
@@ -18,6 +17,7 @@ Description: An exploratory and heuristic approach for specification search in
     models, we consider only the relevant model specifications (structures), i.e.,
     those that are both stable (occur frequently) and parsimonious and use those to
     infer a causal model.
+    Compatibility updates by Renova.
 URL: https://github.com/rahmarid/stablespec
 BugReports: https://github.com/rahmarid/stablespec/issues
 Depends: R (>= 3.1.0)
